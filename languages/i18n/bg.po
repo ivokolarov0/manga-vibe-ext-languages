@@ -1241,6 +1241,10 @@ msgstr "Копие отпреди"
 msgid "Copy path"
 msgstr "Копирай пътя"
 
+#: app/plugins/builtin/continue_page/templates/views/continue.html
+msgid "Could not load Continue reading: {error}"
+msgstr "„Продължи четенето“ не можа да се зареди: {error}"
+
 #: app/plugins/builtin/home_page/templates/views/home.html
 msgid "Could not load Home: {error}"
 msgstr "Началната страница не можа да се зареди: {error}"
@@ -1252,6 +1256,10 @@ msgstr "Страница {n} не можа да се зареди"
 #: app/plugins/builtin/library_page/templates/views/library.html
 msgid "Could not load the library: {error}"
 msgstr "Библиотеката не можа да се зареди: {error}"
+
+#: app/web/templates/settings/plugins.html
+msgid "Could not load the plugin sources: {error}"
+msgstr "Източниците на добавки не можаха да се заредят: {error}"
 
 #: app/web/static/js/app.js
 msgid "Could not save the view: {error}"

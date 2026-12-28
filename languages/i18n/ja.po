@@ -1234,6 +1234,10 @@ msgstr "以前のコピー"
 msgid "Copy path"
 msgstr "パスをコピー"
 
+#: app/plugins/builtin/continue_page/templates/views/continue.html
+msgid "Could not load Continue reading: {error}"
+msgstr "「続きを読む」を読み込めませんでした：{error}"
+
 #: app/plugins/builtin/home_page/templates/views/home.html
 msgid "Could not load Home: {error}"
 msgstr "ホームを読み込めませんでした：{error}"
@@ -1245,6 +1249,10 @@ msgstr "{n} ページを読み込めませんでした"
 #: app/plugins/builtin/library_page/templates/views/library.html
 msgid "Could not load the library: {error}"
 msgstr "ライブラリを読み込めませんでした：{error}"
+
+#: app/web/templates/settings/plugins.html
+msgid "Could not load the plugin sources: {error}"
+msgstr "プラグインのソースを読み込めませんでした：{error}"
 
 #: app/web/static/js/app.js
 msgid "Could not save the view: {error}"
