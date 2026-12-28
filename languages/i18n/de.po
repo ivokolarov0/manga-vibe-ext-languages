@@ -1241,6 +1241,10 @@ msgstr "Kopie von vorher"
 msgid "Copy path"
 msgstr "Pfad kopieren"
 
+#: app/plugins/builtin/continue_page/templates/views/continue.html
+msgid "Could not load Continue reading: {error}"
+msgstr "„Weiterlesen“ konnte nicht geladen werden: {error}"
+
 #: app/plugins/builtin/home_page/templates/views/home.html
 msgid "Could not load Home: {error}"
 msgstr "Die Startseite konnte nicht geladen werden: {error}"
@@ -1252,6 +1256,10 @@ msgstr "Seite {n} konnte nicht geladen werden"
 #: app/plugins/builtin/library_page/templates/views/library.html
 msgid "Could not load the library: {error}"
 msgstr "Die Bibliothek konnte nicht geladen werden: {error}"
+
+#: app/web/templates/settings/plugins.html
+msgid "Could not load the plugin sources: {error}"
+msgstr "Die Plugin-Quellen konnten nicht geladen werden: {error}"
 
 #: app/web/static/js/app.js
 msgid "Could not save the view: {error}"
